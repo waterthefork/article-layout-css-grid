@@ -1,3 +1,3 @@
-# The Odin Project - Project Admin Dashboard
+# The Odin Project -Dashboard
 
-CSS grid and flexbox
+Using CSS grid and flexbox
