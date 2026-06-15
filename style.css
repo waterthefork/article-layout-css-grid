@@ -1,0 +1,43 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  min-height: 100dvh;
+}
+aside {
+  background-color: yellow;
+}
+aside nav {
+  background-color: blue;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+aside nav a {
+  background-color: purple;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 16px;
+}
+main {
+  background-color: red;
+  display: flex;
+  flex-direction: column;
+}
+header > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 24px;
+}
+.controls {
+  display: flex;
+  flex-direction: column;
+  background-color: brown;
+}
