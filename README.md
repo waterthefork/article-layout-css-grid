@@ -1,1 +1,3 @@
-# article-layout-css-grid
+# The Odin Project -Dashboard
+
+Using CSS grid and flexbox
